@@ -1,0 +1,10 @@
+name: ara4769
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Classical Tragedy Curator — classical tragedy curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4769, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4769:
+    main: src/main.cr
